@@ -10,7 +10,7 @@ To go live, please ensure the following is completed **10 minutes before going l
 
 Before the event goes live:
 
-2. Ensure your Streamyard setup and branding works; understand the queues and [host conduct](./host-conduct)
+2. Ensure your audio and video works and the 'Brand' is set to 'This Week in Svelte'; understand the queues and [host conduct](./host-conduct)
 
 When you're ready to go live:
 
